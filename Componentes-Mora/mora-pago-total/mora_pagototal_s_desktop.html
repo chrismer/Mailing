@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+  <!--[if !mso]>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <![endif]-->
+  <title>Total a Pagar</title>
+  <style type="text/css">
+  html, body {
+    margin: 0 auto !important;
+    padding: 0 !important;
+    height: 100% !important;
+    width: 100% !important;
+    font-family: 'Roboto', 'Trebuchet MS', Arial, Helvetica, sans-serif !important;
+    background-color: #ffffff; /* Fondo blanco general */
+  }
+  
+  * {
+    -ms-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+  
+  table, td {
+    mso-table-lspace: 0pt;
+    mso-table-rspace: 0pt;
+  }
+  
+  table {
+    border-spacing: 0 !important;
+    border-collapse: collapse;
+    margin: 0 auto;
+  }
+  
+  @media screen and (max-device-width: 599px), screen and (max-width: 599px) {
+    .wrapper {
+      width: 100% !important;
+      max-width: 600px !important; /* Mantenemos el wrapper general si se usa */
+    }
+    
+    .card-padding {
+      /* Padding Mobile: 16px T/B, 16px L/R */
+      padding: 16px !important;
+    }
+
+    .total-card {
+        max-width: 100% !important; /* La tarjeta azul ocupa todo el ancho móvil */
+    }
+
+    .total-title {
+        font-size: 16px !important;
+        line-height: 26px !important;
+    }
+    .total-price {
+        font-size: 24px !important;
+        line-height: 32px !important;
+    }
+  }
+  </style>
+</head>
+<body style="margin: 0px; padding: 0px; background-color: #ffffff;">
+<center style="width: 100%; background-color: #ffffff;">
+
+<!-- Wrapper principal (invisible, para centrar) -->
+<table border="0" cellpadding="0" cellspacing="0" class="wrapper" style="border-collapse:collapse; max-width:600px;" width="100%">
+  <tbody>
+    <tr>
+      <!-- Padding Desktop: 16px T/B, 48px L/R -->
+      <!-- Padding Mobile: 16px (definido en .card-padding) -->
+      <td align="center" style="margin:0; border:0; padding: 16px 48px;" class="card-padding">
+        
+        <!--[if (gte mso 9)|(IE)]>
+        <table align="center" border="0" cellspacing="0" cellpadding="0" width="430" style="max-width:430px; border-collapse:collapse;" bgcolor="#C8EEFF">
+        <tr>
+        <td align="center" valign="top" width="430">
+        <![endif]-->
+        
+        <!-- Esta es la tabla con el borde redondeado -->
+        <table align="center" border="0" cellpadding="0" cellspacing="0" 
+             class="total-card"
+             style="border-collapse:separate; max-width:430px; border-radius: 8px;" 
+             width="100%" bgcolor="#C8EEFF">
+          <tbody>
+            
+            <!-- Espaciador superior -->
+            <tr>
+              <td height="12" style="font-size: 1px; line-height: 1px;">&nbsp;</td>
+            </tr>
+
+            <!-- Fila 1: Total a pagar -->
+            <tr>
+              <td align="center" class="total-title"
+                  style="padding: 0 16px; margin: 0; font-size:18px; font-weight: 500; line-height: 26px; text-align: center; font-family: 'Roboto', Arial, sans-serif; border:none !important; color: #121212;">
+                Total a pagar
+              </td>
+            </tr>
+
+            <!-- Fila 2: Precio -->
+            <tr>
+              <td align="center" class="total-price"
+                  style="padding: 0 16px; margin: 0; font-size: 24px; font-weight: 700; line-height: 32px; text-align: center; font-family: 'Roboto', Arial, sans-serif; border:none !important; color: #015FB2;"> <!-- Color Azul Oscuro -->
+                $1,000,000
+              </td>
+            </tr>
+            
+            <!-- Espaciador inferior -->
+            <tr>
+              <td height="12" style="font-size: 1px; line-height: 1px;">&nbsp;</td>
+            </tr>
+
+          </tbody>
+        </table>
+        
+        <!--[if (gte mso 9)|(IE)]>
+        </td>
+        </tr>
+        </table>
+        <![endif]-->
+        
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+</center>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<meta charset="UTF-8" /><meta
+  name="viewport"
+  content="width=device-width, initial-scale=1.0"
+/><meta name="x-apple-disable-message-reformatting" /><meta
+  name="color-scheme"
+  content="light dark"
+/><meta name="supported-color-schemes" content="light dark" /><title> </title
+><style type="text/css">
+  /* General Resets */
+  body {
+    margin: 0;
+    width: 100%;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    background-color: #f3f3f3;
+  }
+  table,
+  td {
+    margin: 0;
+    padding: 0;
+  }
+  table {
+    border-spacing: 0;
+    border-collapse: collapse;
+    width: 100%;
+  }
+  td {
+    padding: 0;
+  }
+  img {
+    border: 0;
+    display: block;
+    width: 100%;
+    max-width: 600px;
+  }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  /* Hero Section */
+  .hero {
+    max-width: 600px;
+    width: 100%;
+    height: 173px;
+    color: #ffffff;
+    text-align: center;
+    position: relative;
+  }
+
+  .hero-image-container {
+    width: 100%;
+    max-width: 600px;
+    height: 173px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 600px;
+    height: 173px;
+    object-fit: cover;
+    object-position: left center;
+  }
+
+  .hero h1 {
+    font-family: Roboto, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 44px;
+    margin: 0;
+    padding: 20px 0;
+    color: #ffffff;
+  }
+
+  /* Mobile Responsiveness */
+  @media only screen and (max-width: 599px) {
+    .hero {
+      width: 100% !important;
+      max-width: 360px !important;
+      height: 149px !important;
+    }
+    .hero-image-container {
+      height: 149px !important;
+    }
+    .hero-image {
+      height: 149px !important;
+      width: auto !important;
+      min-width: 100% !important;
+    }
+    .hero h1 {
+      font-size: 28px !important;
+      line-height: 36px !important;
+      padding: 10px 20px !important;
+    }
+  }
+
+  /* Dark Mode */
+  @media (prefers-color-scheme: dark) {
+    .hero h1 {
+      color: #ffffff !important;
+    }
+  }
+</style>
+<table
+  border="0"
+  cellpadding="0"
+  cellspacing="0"
+  class="hero-container"
+  role="presentation"
+  width="100%"
+>
+  <tr>
+    <td align="center">
+      <!-- Hero Section -->
+      <table role="presentation" style="max-width: 600px" width="100%">
+        <tr>
+          <td
+            class="hero"
+            style="width: 100%; height: 173px; position: relative"
+          >
+            <!-- Image Container for Cropping -->
+            <div
+              class="hero-image-container"
+              style="
+                width: 100%;
+                max-width: 600px;
+                height: 173px;
+                overflow: hidden;
+                position: relative;
+              "
+            >
+              <!-- Fallback for Gmail: Use a regular image --><!--[if !mso
+              ]><!--><img
+                alt="Hero Image"
+                class="hero-image"
+                src="https://image.info.personalflow.com.ar/lib/fe2d11747364047b711075/m/1/57e9a468-7662-440a-85be-eb6f058a06ad.png"
+                style="
+                  width: 100%;
+                  max-width: 600px;
+                  height: 173px;
+                  object-fit: cover;
+                  object-position: left center;
+                  position: absolute;
+                  top: 0;
+                  left: 0;
+                  z-index: 1;
+                "
+              />
+              <!--<![endif]-->
+              <!-- VML for Outlook -->
+              <!--[if mso]>
+                <v:rect
+                  xmlns:v="urn:schemas-microsoft-com:vml"
+                  fill="true"
+                  stroke="false"
+                  style="width: 600px; height: 173px"
+                >
+                  <v:fill
+                    type="frame"
+                    src="https://image.info.personalflow.com.ar/lib/fe2d11747364047b711075/m/1/57e9a468-7662-440a-85be-eb6f058a06ad.png"
+                    color="#346565"
+                    aspect="atleast"
+                  />
+                  <v:textbox
+                    inset="0,0,0,0"
+                    style="mso-fit-shape-to-text: true; height: 173px"
+                  >
+                    <table
+                      width="100%"
+                      height="100%"
+                      role="presentation"
+                      style="
+                        border-spacing: 0;
+                        border-collapse: collapse;
+                        text-align: center;
+                      "
+                    >
+                      <tr>
+                        <td
+                          style="
+                            color: #ffffff;
+                            font-family: Roboto, Arial, sans-serif;
+                            font-size: 36px;
+                            line-height: 44px;
+                            font-weight: 400;
+                            text-align: center;
+                            height: 173px;
+                          "
+                        >
+                          Mirá cómo pagar tu factura
+                        </td>
+                      </tr>
+                    </table>
+                  </v:textbox>
+                </v:rect>
+              <![endif]-->
+            </div>
+            <!-- Text overlay for non-Outlook clients --><!--[if !mso]><!-->
+            <div
+              style="
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 173px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                z-index: 2;
+              "
+            >
+              <h1
+                style="
+                  color: #ffffff;
+                  font-family: Roboto, Arial, sans-serif;
+                  font-weight: 400;
+                  font-size: 36px;
+                  line-height: 44px;
+                  text-align: center;
+                  margin: 0;
+                  padding: 20px;
+                "
+              >
+                Mirá cómo pagar tu factura
+              </h1>
+            </div>
+            <!--<![endif]-->
+          </td>
+        </tr>
+      </table>
+      <!-- End Hero Section -->
+    </td>
+  </tr>
+</table>

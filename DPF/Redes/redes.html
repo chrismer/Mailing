@@ -1,0 +1,89 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title></title>
+<style type="text/css">
+    body {
+        margin: 0;
+    }
+
+    /* Mobile: Centrado y full-width */
+    @media only screen and (max-width: 599px) {
+        .social-wrapper {
+            width: 100% !important;
+            max-width: 100% !important;
+        }
+
+        .social-bar {
+            height: 70px !important;
+            /* Leve ajuste para mobile */
+            background-size: cover !important;
+            background-position: center center !important;
+        }
+
+        .mobile-link {
+            height: 70px !important;
+            line-height: 70px !important;
+        }
+
+        .social-td {
+            /* Igual para centrar visual */
+            padding: 0 !important;
+        }
+
+        .brand-td {
+            width: 33.33% !important;
+            /* Brand toma mismo espacio para balance */
+        }
+    }
+</style>
+<center>
+    <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; background-color: #ffffff;"
+        width="100%">
+        <tr>
+            <td align="center" style="padding: 0;">
+                <!-- Wrapper: 600px desktop -->
+                <table border="0" cellpadding="0" cellspacing="0" class="social-wrapper"
+                    style="border-collapse: collapse; width: 600px; max-width: 600px;" width="600">
+                    <tr class="social-bar"
+                        background="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/c6000471-e59c-4c2e-b655-2af3d7a0c3ec.png"
+                        style="
+                            background-image: url('https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/c6000471-e59c-4c2e-b655-2af3d7a0c3ec.png');
+                            background-size: 100% 100%;
+                            background-repeat: no-repeat;
+                            background-position: center center;
+                            height: 80px; /* Alto de la imagen; ajusta si medís diferente */
+                            min-height: 80px;
+                        ">
+                        <!-- TD Brand (no clickeable, o agregá <a> si querés link al home) -->
+
+                        <!-- TD FB Click -->
+                        <td class="social-td" align="center"
+                            style="width: 45%; padding: 0; vertical-align: middle; cursor: pointer;">
+                            <a href="https://facebook.com/" class="mobile-link"
+                                style="display: block; width: 100%; height: 80px; text-decoration: none; color: transparent;">
+                                <!-- Área clickeable transparente -->
+                            </a>
+                        </td>
+                        <!-- TD X Click -->
+                        <td class="social-td" align="center"
+                            style="width: 10%; padding: 0; vertical-align: middle; cursor: pointer;">
+                            <a href="https://twitter.com/" class="mobile-link"
+                                style="display: block; width: 100%; height: 80px; text-decoration: none; color: transparent;">
+                                <!-- Área clickeable transparente -->
+                            </a>
+                        </td>
+                        <!-- TD YT Click -->
+                        <td class="social-td" align="center"
+                            style="width: 45%; padding: 0; vertical-align: middle; cursor: pointer;">
+                            <a href="https://youtube.com/" class="mobile-link"
+                                style="display: block; width: 100%; height: 80px; text-decoration: none; color: transparent;">
+                                <!-- Área clickeable transparente -->
+                            </a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</center>

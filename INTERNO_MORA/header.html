@@ -1,0 +1,51 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>
+</title>
+<style type="text/css">
+    body {
+        margin: 0
+    }
+
+    /* MEDIA QUERIES - Específicos para el Header */
+    @media only screen and (max-width: 599px) {
+
+        /* Asegura que el contenedor no supere el ancho del móvil */
+        .header-wrapper-mobile {
+            width: 100% !important;
+            max-width: 600px !important;
+            /* En header solemos dejar que fluya hasta el ancho de la imagen */
+        }
+
+        /* La imagen se ajusta al 100% del ancho del dispositivo */
+        .header-img-mobile {
+            width: 100% !important;
+            height: auto !important;
+        }
+    }
+</style>
+<center style="width: 100%; background-color: #ffffff;">
+    <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; background-color: #ffffff;"
+        width="100%">
+
+        <tr>
+            <td align="center" style="padding: 0;" valign="top">
+                <!-- INICIO COMPONENTE HEADER --><!-- Wrapper principal: 600px de ancho max -->
+                <table border="0" cellpadding="0" cellspacing="0" class="header-wrapper-mobile"
+                    style="border-collapse: collapse; width: 600px; max-width: 600px;" width="600">
+
+                    <tr>
+                        <td align="center" style="padding: 0;">
+                            <!-- IMAGEN DE CABECERA --><!-- display: block es vital para evitar espacios blancos abajo en Outlook/Gmail --><img
+                                alt="Personal Flow" class="header-img-mobile"
+                                src="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/9f9710eb-2116-4104-9268-cbebeb54bd63.png"
+                                style="display: block; border: 0; outline: none; text-decoration: none; width: 100%; max-width: 600px; height: auto;"
+                                width="600">
+                        </td>
+                    </tr>
+                </table><!-- FIN COMPONENTE HEADER -->
+            </td>
+        </tr>
+    </table>
+</center>

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="supported-color-schemes" content="light dark" />
+    <style type="text/css">
+      .main-container,
+      .title,
+      .card-title,
+      .card-number,
+      .installment-title,
+      .badge,
+      .installment-details,
+      .subtotal,
+      .total-row,
+      .total-label,
+      .total-amount {
+        font-family: Roboto, Arial, sans-serif;
+      }
+      .title,
+      .card-title,
+      .installment-title,
+      .installment-details,
+      .subtotal,
+      .total-label,
+      .total-amount {
+        color: #303033;
+      }
+      .card-number {
+        color: #46464a;
+      }
+      .badge {
+        color: #002109;
+      }
+      .main-container {
+        width: 100%;
+        max-width: 568px;
+      }
+      .title {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 26px;
+      }
+      .inner-box {
+        background-color: #ffffff;
+        border: 1px solid #e3e1e6;
+        border-radius: 8px;
+      }
+      .card-title {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+      }
+      .card-number {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+      }
+      .installment-title {
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+      }
+      .badge {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+        background-color: #cef9d5;
+        border-radius: 28px;
+      }
+      .installment-details {
+        font-size: 16px;
+        line-height: 24px;
+      }
+      .installment-strong {
+        font-weight: 700;
+      }
+      .subtotal {
+        font-size: 16px;
+        line-height: 24px;
+      }
+      .subtotal-strong {
+        font-weight: 700;
+      }
+      .total-row {
+        background-color: #e4d7ff;
+      }
+      .total-label {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+      }
+      .total-amount {
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+      }
+      .divider {
+        border-top: 1px solid #e3e1e6;
+      }
+      .icon-img {
+        width: 46.67px;
+        height: 46.67px;
+      }
+      @media only screen and (max-width: 599px) {
+        .main-container {
+          width: 100% !important;
+          max-width: 328px !important;
+        }
+        .title {
+          font-size: 16px !important;
+          line-height: 24px !important;
+        }
+        .card-title {
+          font-size: 14px !important;
+          line-height: 22px !important;
+        }
+        .card-number {
+          font-size: 12px !important;
+          line-height: 16px !important;
+        }
+        .installment-title {
+          font-size: 14px !important;
+          line-height: 22px !important;
+        }
+        .badge {
+          font-size: 12px !important;
+          line-height: 16px !important;
+          border-radius: 16px !important;
+        }
+        .installment-details {
+          font-size: 14px !important;
+          line-height: 22px !important;
+        }
+        .installment-strong {
+          font-size: 14px !important;
+          line-height: 22px !important;
+        }
+        .subtotal {
+          font-size: 14px !important;
+          line-height: 22px !important;
+        }
+        .subtotal-strong {
+          font-size: 14px !important;
+          line-height: 22px !important;
+        }
+      }
+      /*
+    @media (prefers-color-scheme: dark) {
+      .main-container { background-color: #2A2A3A !important; }
+      .inner-box { background-color: #3A3A4A !important; border-color: #5A5A6A !important; }
+      .title, .card-title, .installment-title, .installment-details, .subtotal, .total-label, .total-amount { color: #E6E6E6 !important; }
+      .card-number { color: #A0A0A0 !important; }
+      .badge { color: #002109 !important; background-color: #A8E8B0 !important; }
+      .total-row { background-color: #D0C4EA !important; }
+      .divider { border-color: #5A5A6A !important; }
+    }*/
+    </style>
+    <!--[if mso]>
+      <style type="text/css">
+        table {
+          border-collapse: collapse;
+        }
+        td {
+          font-family: Arial, sans-serif;
+        }
+        .outlook-width {
+          width: 568px !important;
+        }
+        .inner-box {
+          mso-border-alt: solid #e3e1e6 1px;
+        }
+      </style>
+    <![endif]-->
+  </head>
+  <body>
+    <table
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      role="presentation"
+      width="100%"
+    >
+      <tr>
+        <td
+          height="16"
+          style="
+            font-size: 16px;
+            line-height: 16px;
+            mso-line-height-rule: exactly;
+          "
+        >
+           
+        </td>
+      </tr>
+    </table>
+    <table
+      class="main-container"
+      align="center"
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      border="0"
+      style="max-width: 568px"
+    >
+      <tr>
+        <td align="center">
+          <!--[if mso]>
+      <table width="568" cellpadding="0" cellspacing="0" border="0" class="outlook-width">
+      <tr>
+      <td style="padding: 12px;">
+      <![endif]-->
+          <table
+            width="100%"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            role="presentation"
+          >
+            <tr>
+              <td
+                class="title"
+                style="
+                  font-size: 18px;
+                  font-weight: 400;
+                  line-height: 26px;
+                  color: #303033;
+                  text-align: left;
+                  padding-bottom: 12px;
+                  mso-line-height-rule: exactly;
+                "
+              >
+                Método de pago
+              </td>
+            </tr>
+            <tr>
+              <td
+                class="inner-box"
+                style="
+                  background-color: #ffffff;
+                  border: 1px solid #e3e1e6;
+                  border-radius: 8px;
+                  padding: 16px;
+                "
+              >
+                <table
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  role="presentation"
+                >
+                  <!-- Card Details -->
+                  <tr>
+                    <td style="padding: 4px 0">
+                      <table
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        role="presentation"
+                      >
+                        <!-- Card Info -->
+                        <tr>
+                          <td style="padding-bottom: 8px">
+                            <table
+                              width="100%"
+                              cellpadding="0"
+                              cellspacing="0"
+                              border="0"
+                              role="presentation"
+                            >
+                              <tr>
+                                <td
+                                  style="
+                                    width: 46.67px;
+                                    vertical-align: middle;
+                                    padding-right: 8px;
+                                  "
+                                >
+                                  <img
+                                    class="icon-img"
+                                    src="https://image.info.personalflow.com.ar/lib/fe2d11747364047b711075/m/1/4ffffbe0-09ba-4a00-8091-0d5d5c71139f.png"
+                                    width="46.67"
+                                    height="46.67"
+                                    alt="Visa Icon"
+                                    style="
+                                      width: 46.67px;
+                                      height: 46.67px;
+                                      display: block;
+                                    "
+                                  />
+                                </td>
+                                <td style="vertical-align: middle">
+                                  <table
+                                    width="100%"
+                                    cellpadding="0"
+                                    cellspacing="0"
+                                    border="0"
+                                    role="presentation"
+                                  >
+                                    <tr>
+                                      <td
+                                        class="card-title"
+                                        style="
+                                          font-size: 16px;
+                                          font-weight: 400;
+                                          line-height: 24px;
+                                          color: #303033;
+                                          text-align: left;
+                                        "
+                                      >
+                                        Tarjeta de crédito
+                                      </td>
+                                    </tr>
+                                    <tr>
+                                      <td
+                                        class="card-number"
+                                        style="
+                                          font-size: 14px;
+                                          font-weight: 400;
+                                          line-height: 22px;
+                                          color: #46464a;
+                                          text-align: left;
+                                        "
+                                      >
+                                        Terminada en 5486
+                                      </td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                        <!-- Installment Plan -->
+                        <tr>
+                          <td style="padding-bottom: 4px">
+                            <table
+                              width="100%"
+                              cellpadding="0"
+                              cellspacing="0"
+                              border="0"
+                              role="presentation"
+                            >
+                              <!-- Cuota + Badge alineados como en la primera imagen -->
+                              <tr>
+                                <td style="padding-bottom: 4px">
+                                  <table
+                                    cellpadding="0"
+                                    cellspacing="0"
+                                    border="0"
+                                    role="presentation"
+                                  >
+                                    <tr>
+                                      <td style="vertical-align: middle">
+                                        <span
+                                          class="installment-title"
+                                          style="
+                                            font-size: 16px;
+                                            font-weight: 700;
+                                            line-height: 24px;
+                                            color: #303033;
+                                            padding-right: 8px;
+                                          "
+                                        >
+                                          Cuota simple 6
+                                        </span>
+                                      </td>
+                                      <td style="vertical-align: middle">
+                                        <span
+                                          class="badge"
+                                          style="
+                                            font-size: 14px;
+                                            font-weight: 400;
+                                            line-height: 22px;
+                                            color: #002109;
+                                            background-color: #cef9d5;
+                                            border-radius: 28px;
+                                            padding: 2px 8px;
+                                            display: inline-block;
+                                          "
+                                        >
+                                          Sin interés
+                                        </span>
+                                      </td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td
+                                  class="installment-details"
+                                  style="
+                                    font-size: 16px;
+                                    font-weight: 400;
+                                    line-height: 24px;
+                                    color: #303033;
+                                    text-align: left;
+                                  "
+                                >
+                                  <span
+                                    class="installment-strong"
+                                    style="font-weight: 700"
+                                    >6x</span
+                                  >
+                                  $23.467,37
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <!-- Divider -->
+                  <tr>
+                    <td style="padding: 4px 0">
+                      <table
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        role="presentation"
+                      >
+                        <tr>
+                          <td
+                            class="divider"
+                            style="border-top: 1px solid #e3e1e6"
+                          ></td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <!-- Subtotal -->
+                  <tr>
+                    <td
+                      class="subtotal"
+                      style="
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 24px;
+                        color: #303033;
+                        text-align: right;
+                        padding-bottom: 12px;
+                      "
+                    >
+                      Total
+                      <span class="subtotal-strong" style="font-weight: 700"
+                        >$1.371.497</span
+                      >
+                    </td>
+                  </tr>
+                  <!-- Total Row -->
+                  <tr>
+                    <td
+                      class="total-row"
+                      style="background-color: #e4d7ff; padding: 8px"
+                    >
+                      <table
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        role="presentation"
+                      >
+                        <tr>
+                          <td
+                            class="total-label"
+                            style="
+                              font-size: 16px;
+                              font-weight: 400;
+                              line-height: 24px;
+                              color: #303033;
+                              text-align: left;
+                            "
+                          >
+                            Pago total
+                          </td>
+                          <td
+                            class="total-amount"
+                            style="
+                              font-size: 16px;
+                              font-weight: 700;
+                              line-height: 24px;
+                              color: #303033;
+                              text-align: right;
+                            "
+                          >
+                            $2.671.497,10
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+          <!--[if mso]>
+      </td>
+      </tr>
+      </table>
+      <![endif]-->
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

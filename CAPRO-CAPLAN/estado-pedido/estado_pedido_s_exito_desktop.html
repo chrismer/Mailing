@@ -1,0 +1,117 @@
+<style type="text/css">
+  @media screen and (max-width: 599px) {
+    .estado-pedido {
+      width: 100% !important;
+      max-width: 328px !important;
+      padding: 16px 20px !important;
+    }
+
+    .estado-pedido-content {
+      width: 100% !important;
+      max-width: 328px !important;
+      padding: 16px 20px !important;
+    }
+
+    .estado-pedido-icono {
+      width: 26px;
+    }
+
+    .estado-pedido-texto {
+      font-size: 14px !important;
+      line-height: 22px !important;
+    }
+  }
+
+  /* Fuerza fondo blanco y color negro en modo oscuro */
+  [data-ogsc] .estado-pedido-content,
+  [data-ogsb] .estado-pedido-content,
+  u + .body .estado-pedido-content {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  /* General */
+  .estado-pedido-content {
+    background-color: #ffffff;
+    border-radius: 8px;
+  }
+
+  .estado-pedido-texto {
+    color: #121212;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+  }
+</style>
+
+<table
+  align="center"
+  role="presentation"
+  style="width: 100%; max-width: 600px; border: none; border-spacing: 0"
+>
+  <tr>
+    <td>
+      <table
+        align="center"
+        border="0"
+        cellpadding="0"
+        cellspacing="0"
+        style="max-width: 600px; width: 100%; margin-top: 24px"
+        width="100%"
+      >
+        <tr>
+          <td align="center">
+            <!-- Contenedor de la tarjeta -->
+            <!--[if mso]>
+              <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:568px;height:60px;border-radius:8px;">
+                <v:fill color="#FFFFFF" />
+                <v:textbox inset="0,0,0,0">
+              <![endif]-->
+            <table
+              align="center"
+              border="0"
+              cellpadding="0"
+              cellspacing="0"
+              class="estado-pedido-content"
+              height="60"
+              style="
+                background-color: #cef9d5;
+                border-radius: 8px;
+                padding: 16px 20px;
+              "
+              width="588"
+            >
+              <tr>
+                <!-- Ícono -->
+                <td style="padding-right: 10px" width="26">
+                  <img
+                    alt="Estado de Pedido"
+                    src="https://image.info.personalflow.com.ar/lib/fe2d11747364047b711075/m/1/c9ed3b07-1e7d-432d-b8b0-7db36c4616d4.png"
+                    width="28"
+                  />
+                </td>
+                <!-- Texto del estado -->
+                <td
+                  style="
+                    color: #121212;
+                    font-family: Roboto, Arial, sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                  "
+                >
+                  Tu abono ya está activo en la línea 3513728549
+                </td>
+              </tr>
+            </table>
+            <!--[if mso]>
+            </v:textbox>
+            </v:roundrect>
+          <![endif]-->
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>

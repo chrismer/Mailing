@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <meta name="supported-color-schemes" content="light dark" />
+    <title>ENACOM Small Component</title>
+
+    <style type="text/css">
+      /* General Resets */
+      body {
+        margin: 0;
+        padding: 0;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+        /* Removido: background-color: #121212; */
+      }
+      table,
+      td,
+      tr {
+        border-collapse: collapse; /* Standard email practice */
+        mso-table-lspace: 0pt;
+        mso-table-rspace: 0pt;
+      }
+      img {
+        border: 0;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+        display: block;
+      }
+      a {
+        text-decoration: none;
+        color: inherit; /* Color se define inline o en la celda padre */
+      }
+
+      /* Outer wrapper table for max-width, centering, and background */
+      /* Estilos inline se aplican directamente en la etiqueta table */
+      .outer-wrapper {
+        max-width: 600px; /* Desktop max width */
+        margin: 0 auto; /* Center table */
+        background-color: #121212; /* Background color del componente */
+        color: white; /* Color de texto por defecto para herencia */
+      }
+
+      /* Cell for vertical padding (top/bottom) */
+      /* Estilos inline se aplican directamente en la etiqueta td */
+      .v-padding-cell {
+        padding-top: 20px; /* Desktop Top Padding */
+        padding-bottom: 20px; /* Desktop Bottom Padding */
+        text-align: left; /* Alineación a la izquierda */
+      }
+
+      /* Inner table for content width control and horizontal centering */
+      /* Estilos inline se aplican directamente en la etiqueta table */
+      .content-table {
+        width: 100%; /* Ensure it takes full width up to max-width */
+        max-width: 472px; /* Desktop content width */
+        margin: 0 auto; /* Center content table (el bloque de contenido) */
+      }
+
+      /* Cell for horizontal padding (left/right) and content */
+      /* Estilos inline se aplican directamente en la etiqueta td */
+      .h-padding-cell {
+        /*padding-left: 64px;  Desktop Left Padding 
+        padding-right: 64px;  Desktop Right Padding */
+        font-family: Roboto, Arial, sans-serif;
+        font-size: 16px; /* Desktop Font Size */
+        line-height: 24px; /* Desktop Line Height */
+        font-weight: 400;
+        color: white; /* Text color para separadores y herencia */
+        text-align: left; /* Alineación a la izquierda */
+      }
+
+      /* Styles for the links */
+      /* Estilos inline se aplican directamente en la etiqueta a */
+      .enacom-link {
+        color: white; /* Link color */
+        text-decoration: underline; /* Underline */
+        /*display: inline-block;  Para control de line-height/spacing */
+        line-height: 24px; /* Match desktop line height */
+        font-size: 16px; /* Match desktop font size */
+      }
+
+      /* Hide the mobile break element by default on desktop */
+      .mobile-break {
+        display: none;
+        mso-hide: all; /* Hide from Outlook */
+      }
+
+      /* Mobile Responsiveness - ESTOS ESTILOS SOLO VAN AQUÍ */
+      @media only screen and (max-width: 599px) {
+        /* Adjust outer wrapper width */
+        .outer-wrapper {
+          width: 100% !important; /* Take full width on mobile */
+          max-width: 360px !important; /* Mobile max width */
+        }
+
+        /* Adjust vertical padding for mobile */
+        .v-padding-cell {
+          padding-top: 8px !important; /* Mobile Top Padding */
+          padding-bottom: 8px !important; /* Mobile Bottom Padding */
+        }
+
+        /* Adjust content table max-width for mobile */
+        .content-table {
+          max-width: 328px !important; /* Mobile content width */
+        }
+
+        /* Adjust horizontal padding for mobile */
+        .h-padding-cell {
+          padding-left: 16px !important; /* Mobile Left Padding */
+          padding-right: 16px !important; /* Mobile Right Padding */
+          font-size: 14px !important; /* Mobile Font Size */
+          line-height: 22px !important; /* Mobile Line Height */
+          /* text-align can remain left */
+        }
+
+        /* Adjust link styles for mobile if needed (match parent cell or inline) */
+        .enacom-link {
+          font-size: 14px !important; /* Mobile Font Size */
+          line-height: 22px !important; /* Mobile Line Height */
+        }
+
+        /* Show the mobile break element on mobile */
+        .mobile-break {
+          display: inline !important; /* Make it visible */
+          mso-hide: none !important; /* Ensure visible in Outlook on mobile (less reliable, but worth trying) */
+        }
+      }
+
+      /* Dark Mode (Optional) */
+      /* @media (prefers-color-scheme: dark) {
+    // Dark mode styles here if needed, overriding base dark background
+  } */
+    </style>
+  </head>
+  <body>
+    <table
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      width="100%"
+      role="presentation"
+    >
+      <tr>
+        <td
+          height="32"
+          style="
+            font-size: 32px;
+            line-height: 32px;
+            mso-line-height-rule: exactly;
+          "
+        >
+          &nbsp;
+        </td>
+      </tr>
+    </table>
+
+    <table
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      role="presentation"
+      width="100%"
+      class="outer-wrapper"
+      style="
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #121212;
+        color: white;
+      "
+    >
+      <tr>
+        <td
+          align="left"
+          class="v-padding-cell"
+          style="padding-top: 20px; padding-bottom: 20px; text-align: left"
+        >
+          <table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            role="presentation"
+            width="100%"
+            class="content-table"
+            style="width: 100%; max-width: 472px; margin: 0 auto"
+          >
+            <tr>
+              <td
+                align="left"
+                class="h-padding-cell"
+                style="
+                  font-family: Roboto, Arial, sans-serif;
+                  font-size: 16px;
+                  line-height: 24px;
+                  font-weight: 400;
+                  color: white;
+                  text-align: left;
+                "
+              >
+                <a
+                  href="[LINK_TERMINOS_Y_CONDICIONES]"
+                  target="_blank"
+                  class="enacom-link"
+                  style="
+                    color: white;
+                    text-decoration: underline;
+                    line-height: 24px;
+                    font-size: 16px;
+                  "
+                >
+                  Términos y condiciones
+                </a>
+                <span
+                  style="
+                    color: white;
+                    font-size: 16px;
+                    line-height: 24px;
+                    font-weight: 400;
+                    font-family: Roboto, Arial, sans-serif;
+                  "
+                >
+                  |
+                  <a
+                  href="[LINK_POLITICA_PRIVACIDAD]"
+                  target="_blank"
+                  class="enacom-link"
+                  style="
+                    color: white;
+                    text-decoration: underline;
+                    line-height: 24px;
+                    font-size: 16px;
+                  "
+                >
+                  Política de Privacidad
+                </a></span>
+                <span
+                  style="
+                    color: white;
+                    font-size: 16px;
+                    line-height: 24px;
+                    font-weight: 400;
+                    font-family: Roboto, Arial, sans-serif;
+                  "
+                >
+                  |
+                  <a
+                  href="[LINK_POLITICA_PRIVACIDAD]"
+                  target="_blank"
+                  class="enacom-link"
+                  style="
+                    color: white;
+                    text-decoration: underline;
+                    line-height: 24px;
+                    font-size: 16px;
+                  "
+                >
+                Nuevo reglamento TICS
+                </a></span>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

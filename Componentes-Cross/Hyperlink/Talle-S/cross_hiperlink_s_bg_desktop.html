@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="x-apple-disable-message-reformatting" />
+  <meta name="supported-color-schemes" content="light dark" />
+  <title>Hiperlink S Bold Component</title>
+
+  <style type="text/css">
+    /* General Resets */
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    table, td, tr {
+      border-collapse: separate; /* Cambiado a 'separate' para mejor soporte de border-radius */
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+    img {
+      border: 0;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      display: block;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Container Table */
+    .container-table {
+      width: 568px;
+      max-width: 568px;
+      background-color: #ffffff;
+      border: 1px solid #94deff;
+      border-radius: 8px;
+      mso-border-alt: 8px;
+    }
+
+    /* Icon Cell */
+    .icon-cell {
+      width: 26px;
+      padding-right: 4px;
+      vertical-align: middle;
+      text-align: center;
+      line-height: 1;
+    }
+
+    /* Text Link Cell */
+    .text-link-cell {
+      vertical-align: middle;
+      font-family: Roboto, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 22px;
+    }
+
+    /* Text Link (<a> tag) */
+    .text-link-a {
+      color: #0076c7;
+      text-decoration: underline;
+      display: inline-block;
+    }
+
+    /* Mobile Responsiveness */
+    @media only screen and (max-width: 599px) {
+      .container-table {
+        width: 328px !important;
+        max-width: 328px !important;
+        box-sizing: border-box;
+      }
+      .icon-cell {
+        width: 26px !important;
+        padding-right: 4px !important;
+      }
+      .text-link-cell {
+        font-size: 14px !important;
+        line-height: 22px !important;
+      }
+    }
+
+    /* Dark Mode */
+    @media (prefers-color-scheme: dark) {
+      .container-table {
+        /* background-color: #333333 !important; */
+        border: 1px solid #66b3ff !important;
+      }
+      .text-link-a {
+        color: #66b3ff !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div style="text-size-adjust: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;">
+    <table border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation" style="max-width: 568px; margin: 0 auto;">
+      <tr>
+        <td align="center" style="padding: 16px 0;">
+          <!-- Contenedor Principal -->
+          <table cellpadding="0" cellspacing="0" border="0" width="100%" class="container-table" style="border-radius: 8px; mso-border-alt: 8px;">
+            <tr>
+              <td align="center" style="padding: 12px 16px; border-radius: 8px; mso-border-alt: 8px;">
+                <!-- Interno: ícono + texto -->
+                <table cellpadding="0" cellspacing="0" border="0" role="presentation">
+                  <tr>
+                    <td class="icon-cell">
+                      <img src="https://image.info.personalflow.com.ar/lib/fe2d11747364047b711075/m/1/588bac46-ade1-4513-a8ef-fc13f1d09ee5.png" alt="Icon" width="26" height="26" style="display: block;">
+                    </td>
+                    <td class="text-link-cell">
+                      <a href="[TU_ENLACE_AQUI]" target="_blank" class="text-link-a">Text Link</a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>

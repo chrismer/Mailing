@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Aviso de Deuda</title>
+
+  <!--[if !mso]><!-->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <!--<![endif]-->
+
+  <style type="text/css">
+    /* RESET BASE SEGURO */
+    body {
+      margin: 0;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+      background-color: #f2f2f2;
+    }
+
+    table {
+      border-collapse: collapse;
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    img {
+      border: 0;
+      height: auto;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      -ms-interpolation-mode: bicubic;
+      display: block;
+    }
+
+    /* CLASES UTILITARIAS */
+    .rounded-card {
+      border-collapse: separate !important;
+      border-radius: 8px !important;
+      overflow: hidden;
+    }
+
+    .rounded-card-16 {
+      border-collapse: separate !important;
+      border-radius: 16px !important;
+      overflow: hidden;
+    }
+
+    /* MEDIA QUERIES UNIFICADAS (Max 599px) */
+    @media only screen and (max-width: 599px) {
+
+      /* Wrapper General */
+      .main-wrapper {
+        width: 100% !important;
+        max-width: 600px !important;
+      }
+
+      /* 2. Header */
+      .header-wrapper-mobile {
+        width: 100% !important;
+        max-width: 600px !important;
+      }
+
+      .header-img-mobile {
+        width: 100% !important;
+        height: auto !important;
+      }
+
+      /* 3. Hero */
+      .hero-text-mobile {
+        font-size: 28px !important;
+        line-height: 36px !important;
+      }
+      .hero_img{ 
+        background-size: 100% 149px !important; 
+        height: 149px !important; }
+
+      /* 4. Monto a Pagar */
+      .mobile-card {
+        width: 100% !important;
+        max-width: 328px !important;
+        margin: 0 auto !important;
+      }
+
+      .stack-column {
+        display: block !important;
+        width: 100% !important;
+        max-width: 328px !important;
+        margin: 0 auto !important;
+      }
+
+      .mobile-gap {
+        display: block !important;
+        height: 8px !important;
+        width: 100% !important;
+      }
+
+      .desktop-gap {
+        display: none !important;
+      }
+
+      .text-label {
+        font-size: 14px !important;
+        line-height: 20px !important;
+        text-align: center !important;
+        width: 100% !important;
+        display: block !important;
+      }
+
+      .text-value {
+        font-size: 16px !important;
+        line-height: 24px !important;
+        text-align: center !important;
+        width: 100% !important;
+        display: block !important;
+      }
+
+      .inner-padding {
+        padding: 8px !important;
+      }
+
+      /* 5. Notificación */
+      .notification-box {
+        width: 100% !important;
+        max-width: 328px !important;
+        margin: 0 auto !important;
+        border-radius: 8px !important;
+      }
+
+      .notification-text {
+        font-size: 14px !important;
+        line-height: 22px !important;
+      }
+
+      /* 6. QR */
+      .qr-title {
+        font-size: 16px !important;
+        line-height: 24px !important;
+      }
+
+      .qr-subtitle {
+        font-size: 14px !important;
+        line-height: 20px !important;
+      }
+
+      /* 7. Tabla Datos */
+      /* Reutiliza .mobile-card, .inner-padding */
+      .text-base {
+        font-size: 14px !important;
+        line-height: 22px !important;
+      }
+
+      /* 8. WhatsApp */
+      .wa-container-padding {
+        padding: 8px 16px !important;
+      }
+
+      .mobile-borders {
+        border-top: 1px solid #919094 !important;
+        border-bottom: 1px solid #919094 !important;
+      }
+
+      .wa-icon-img {
+        width: 36px !important;
+        height: 36px !important;
+      }
+
+      /* 9. Legales Links */
+      .footer-wrapper-mobile {
+        width: 100% !important;
+        max-width: 360px !important;
+      }
+
+      .footer-padding-mobile {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+      }
+
+      .footer-text-mobile,
+      .footer-link-mobile {
+        font-size: 14px !important;
+        line-height: 22px !important;
+      }
+
+      .footer-content-block {
+        white-space: normal !important;
+      }
+
+      /* 10. Legales Texto */
+      .legal-wrapper-mobile {
+        width: 100% !important;
+        max-width: 360px !important;
+      }
+
+      .legal-text-mobile,
+      .legal-link-mobile {
+        font-size: 12px !important;
+        line-height: 16px !important;
+      }
+    }
+  </style>
+
+  <!-- Fixes para Outlook Desktop -->
+  <!--[if mso]>
+  <style type="text/css">
+    .fallback-font { font-family: Arial, Helvetica, sans-serif !important; }
+    table { border-collapse: collapse !important; }
+  </style>
+  <![endif]-->
+</head>
+
+<body style="margin: 0; background-color: #f2f2f2;">
+  <center style="width: 100%; background-color: #f2f2f2;">
+
+    <!-- 1. VER ONLINE -->
+    <table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f2f2f2;">
+      <tr>
+        <td align="center" height="50"
+          style="padding: 0; font-family: 'Segoe UI', Verdana, sans-serif; font-size: 11px;">
+          <a href="#" style="color: #666666; text-decoration: none;">VER ONLINE</a>
+        </td>
+      </tr>
+    </table>
+
+    <!-- CONTENEDOR PRINCIPAL BLANCO -->
+    <table class="main-wrapper" border="0" cellpadding="0" cellspacing="0" width="600"
+      style="width: 600px; max-width: 600px; background-color: #ffffff;">
+
+      <!-- 2. HEADER (Personal Flow) -->
+      <tr>
+        <td align="center" style="padding: 0;">
+          <table class="header-wrapper-mobile" border="0" cellpadding="0" cellspacing="0" width="600"
+            style="width: 600px; max-width: 600px;">
+            <tr>
+              <td align="center">
+                <img
+                  src="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/5d743225-cb59-4a00-ad3a-f344f3d7ece3.png"
+                  alt="Personal Flow" width="600" class="header-img-mobile"
+                  style="display: block; width: 100%; max-width: 600px; height: auto;" />
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- 3. HERO (Imagen Azul + Texto Variable) -->
+      <tr>
+        <td align="center" style="padding: 0;">
+          <table border="0" cellpadding="0" cellspacing="0" width="100%" style="height: 173px;">
+            <tr>
+              <td align="center"
+                background="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/0a3a1b64-5b0e-4091-94e5-a116a1db0061.png"
+                valign="middle"
+                class="hero_img"
+                style="background-image: url('https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/0a3a1b64-5b0e-4091-94e5-a116a1db0061.png'); background-size: contain; background-position: center; background-repeat: no-repeat;">
+                <!--[if mso]>
+                <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:600px;height:180px;">
+                <v:fill type="tile" src="https://image.info.personalflow.com.ar/lib/fe2d11747364047b711075/m/1/57e9a468-7662-440a-85be-eb6f058a06ad.png" color="#2a8ddc" />
+                <v:textbox inset="0,0,0,0">
+                <![endif]-->
+                <div
+                  style="font-family: 'Roboto', Arial, sans-serif; font-size: 36px; line-height: 44px; color: #ffffff; text-align: center;"
+                  class="hero-text-mobile">
+                  Este es el detalle de tu factura <!-- Ej: ${titulo_hero} -->
+                </div>
+                <!--[if mso]>
+                </v:textbox>
+                </v:rect>
+                <![endif]-->
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- ESPACIADOR -->
+      <tr>
+        <td height="32" style="font-size: 32px; line-height: 32px;">&nbsp;</td>
+      </tr>
+
+      <!-- 4. MONTO A PAGAR (Componente) -->
+      <tr>
+        <td align="center" style="padding: 0 16px;"> 
+          <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 504px;">
+
+            <!-- Caja Azul Total -->
+            <tr>
+              <td align="center">
+                <table class="mobile-card rounded-card" border="0" cellpadding="0" cellspacing="0" width="336"
+                  style="width: 336px; background-color: #C8EEFF; border-radius: 8px; border-collapse: separate; margin: 0 auto;">
+                  <tr>
+                    <td class="inner-padding" align="center" style="padding: 12px;">
+                      <div class="text-label fallback-font"
+                        style="font-family: 'Roboto', Arial, sans-serif; font-size: 18px; color: #121212; line-height: 26px; margin-bottom: 4px; text-align: center;">
+                        Monto a abonar</div>
+                      <div class="text-value fallback-font"
+                        style="font-family: 'Roboto', Arial, sans-serif; font-size: 24px; font-weight: 700; color: #015FB2; line-height: 32px; text-align: center;">
+                        $1,000,000</div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <!-- 7. TABLA DATOS -->
+            <tr>
+              <td align="center" style="padding: 32px 16px 0 16px;">
+                <table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 504px;">
+                  <tr>
+                    <td>
+                      <table class="mobile-card rounded-card" border="0" cellpadding="0" cellspacing="0" width="100%"
+                        style="width: 100%; background-color: #ffffff; border: 1px solid #E3E1E6; border-radius: 8px; border-collapse: separate;">
+                        <tr>
+                          <td class="inner-padding" align="left"
+                            style="padding: 16px; border-bottom: 1px solid #E3E1E6;">
+                            <span class="text-base fallback-font"
+                              style="font-family: 'Roboto', Arial, sans-serif; font-size: 16px; color: #5E5E62; line-height: 24px;">
+                              <strong style="font-weight: 700; color: #5E5E62;">Referencia de pago:</strong>
+                              <span style="font-weight: 400; color: #5E5E62;"> 1000346881510002</span>
+                            </span>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="inner-padding" align="left" style="padding: 16px;">
+                            <span class="text-base fallback-font"
+                              style="font-family: 'Roboto', Arial, sans-serif; font-size: 16px; color: #5E5E62; line-height: 24px;">
+                              <strong style="font-weight: 700; color: #5E5E62;">Método de pago:</strong>
+                              <span style="font-weight: 400; color: #5E5E62;"> QR</span> <!-- Ej: QR -->
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td height="8" style="font-size: 8px; line-height: 8px;">&nbsp;</td>
+            </tr>
+
+
+          </table>
+        </td>
+      </tr>
+
+      <!-- ESPACIADOR -->
+      <tr>
+        <td height="32" style="font-size: 32px; line-height: 32px;">&nbsp;</td>
+      </tr>
+
+      <!-- 6. QR DE PAGO -->
+      <tr>
+        <td align="center">
+          <table border="0" cellpadding="0" cellspacing="0" width="100%"
+            style="width: 100%; background-color: #F0EFF1;">
+            <tr>
+              <td class="container-padding" align="center" style="padding: 32px;">
+                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                  <tr>
+                    <td align="center" class="qr-title fallback-font"
+                      style="font-family: 'Roboto', Arial, sans-serif; font-size: 18px; color: #052C50; line-height: 26px; padding-bottom: 8px;">
+                      QR de pago
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="qr-subtitle fallback-font"
+                      style="font-family: 'Roboto', Arial, sans-serif; font-size: 16px; color: #052C50; line-height: 28px; padding-bottom: 24px;">
+                      Escanea el QR para realizar el pago:
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center">
+                      <img
+                        src="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/effda12c-ce2a-46dd-877b-4df20a926d33.png"
+                        width="160" height="152" alt="Código QR"
+                        style="display: block; border: 0; width: 160px; height: 152px; border-radius: 8px;">
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- 8. WHATSAPP -->
+      <tr>
+        <td align="center" style="padding: 0;">
+          <table class="mobile-borders" border="0" cellpadding="0" cellspacing="0" width="100%"
+            style="width: 100%; background-color: #121212;">
+            <tr>
+              <td class="wa-container-padding" align="center" style="padding: 16px 32px;">
+                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                  <tr>
+                    <td align="left" valign="middle" width="48" style="width: 48px; padding-right: 8px;">
+                      <img class="wa-icon-img"
+                        src="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/acfd5d45-e030-4d83-b4ce-4d0dd2f5dc75.png"
+                        width="40" height="40" alt="WhatsApp"
+                        style="display: block; border: 0; width: 40px; height: 40px;">
+                    </td>
+                    <td align="left" valign="middle">
+                      <div class="text-base fallback-font"
+                        style="font-family: 'Roboto', Arial, sans-serif; font-size: 16px; color: #ffffff; line-height: 24px; font-weight: 400;">
+                        Si tenés alguna consulta acerca de tu nueva promo podés
+                        <a href="${whatsapp_link}"
+                          style="color: #21DBAA; text-decoration: underline; font-weight: 500;">contactarnos</a>
+                        por <span style="font-weight: 500;">WhatsApp</span>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- 9. LEGALES LINKS -->
+      <tr>
+        <td align="center" style="padding: 0;">
+          <table class="footer-wrapper-mobile" border="0" cellpadding="0" cellspacing="0" width="600"
+            style="width: 600px; max-width: 600px; background-color: #ffffff; border-bottom: 1px solid #ACABAF;">
+            <tr>
+              <td class="footer-padding-mobile" align="center" style="padding: 20px 32px;">
+                <div class="footer-content-block"
+                  style="font-family: 'Roboto', Arial, sans-serif; color: #121212; line-height: 24px; text-align: center; white-space: nowrap;">
+                  <a href="${terminos_url}" class="footer-link-mobile"
+                    style="color: #121212; text-decoration: underline; font-size: 16px; font-weight: 400;">Términos y
+                    condiciones</a>
+                  <span class="footer-text-mobile" style="color: #121212; font-size: 14px; padding: 0 4px;">|</span>
+                  <a href="${privacidad_url}" class="footer-link-mobile"
+                    style="color: #121212; text-decoration: underline; font-size: 16px; font-weight: 400;">Política de
+                    Privacidad</a>
+                  <span class="footer-text-mobile" style="color: #121212; font-size: 14px; padding: 0 4px;">|</span>
+                  <a href="${reglamento_tics_url}" class="footer-link-mobile"
+                    style="color: #121212; text-decoration: underline; font-size: 16px; font-weight: 400;">Nuevo
+                    reglamento TICS</a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- 10. LEGALES TEXTO (CFT y Disclaimer) -->
+      <tr>
+        <td align="center" style="padding: 0;">
+          <table class="legal-wrapper-mobile" border="0" cellpadding="0" cellspacing="0" width="600"
+            style="width: 600px; max-width: 600px; background-color: #ffffff; border-collapse: collapse;">
+            <tr>
+              <td align="center">
+
+                <!--[if mso]>
+                <table border="0" cellspacing="0" cellpadding="0" width="600" align="center"><tr><td>
+                <![endif]-->
+
+                <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse;">
+                  <tr>
+                    <!-- Padding: 16px en Desktop y Mobile -->
+                    <td align="center" style="padding: 16px;">
+
+                      <!-- Contenedor de Texto -->
+                      <div style="font-family: 'Roboto', Arial, sans-serif; text-align: left; color: #5E5E62;">
+
+                        <!-- C.F.T. (22px en Desktop y Mobile) -->
+                        <span style="font-size: 22px; line-height: 30px; color: #5E5E62;">C.F.T.: 0%</span>
+                        <br>
+
+                        <!-- Cuerpo del Legal -->
+                        <!-- Desktop: 14px/22px. Clase mobile lo baja a 12px/16px -->
+                        <span class="legal-text-mobile" style="font-size: 14px; line-height: 22px; color: #5E5E62;">
+                          TELECOM ARGENTINA S.A., CUIT 30-63945373-8, GENERAL HORNOS 690, CABA.<br><br>
+                          Si no desea seguir recibiendo nuestras comunicaciones haga click en Desuscribirme
+                          debajo.<br><br>
+                          El titular de los datos personales tiene la facultad de ejercer el derecho de acceso a los
+                          mismos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un
+                          interés legítimo al efecto conforme a lo establecido en el Artículo 14, Inciso 3 de la Ley
+                          25.326.<br><br>
+                          LEY 25.326 - ART. 27. - INC. 3. El titular podrá en cualquier momento solicitar el retiro o
+                          bloqueo de su nombre de los bancos de datos a los que se refiere el presente artículo.<br><br>
+                          DECRETO 1558/01 - ART. 27. - 3er. PÁRRAFO. En toda comunicación con fines de publicidad que se
+                          realice por correo, teléfono, correo electrónico, Internet u otro medio a distancia a conocer,
+                          se deberá indicar, en forma expresa y destacada, la posibilidad del titular del dato de
+                          solicitar el retiro o bloqueo, total o parcial, de su nombre de la base de datos. A pedido del
+                          interesado, se deberá informar el nombre del responsable o usuario del banco de datos que
+                          proveyó la información.<br><br>
+                          La AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, Órgano de control de la ley N° 25.326, tiene la
+                          atribución de atender las denuncia y reclamos que se interpongan con relación al
+                          incumplimiento de las normas sobre protección de datos personales. Para desuscribirte de
+                          nuestras comunicaciones, ingresá
+                        </span>
+
+                        <!-- Link "aquí" -->
+                        <a href="#" class="legal-link-mobile"
+                          style="color: #0076C7; text-decoration: underline; font-size: 14px; line-height: 22px;">aquí</a>
+
+                        <span class="legal-text-mobile"
+                          style="font-size: 14px; line-height: 22px; color: #5E5E62;">.</span>
+
+                      </div>
+
+                    </td>
+                  </tr>
+                </table>
+
+                <!--[if mso]>
+                </td></tr></table>
+                <![endif]-->
+
+              </td>
+            </tr>
+          </table>
+          <!-- FIN COMPONENTE LEGALES TEXTO -->
+        </td>
+      </tr>
+
+
+    </table>
+    <!-- FIN CONTENEDOR PRINCIPAL -->
+
+  </center>
+</body>
+
+</html>

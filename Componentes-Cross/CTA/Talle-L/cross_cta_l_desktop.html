@@ -1,0 +1,163 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="x-apple-disable-message-reformatting" />
+<!-- <meta name="color-scheme" content="light dark" /> -->
+<meta name="supported-color-schemes" content="light dark" />
+<title>CTA L Component</title>
+
+<style type="text/css">
+  /* General Resets */
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  table,
+  td,
+  tr {
+    border-collapse: collapse;
+    mso-table-lspace: 0pt;
+    mso-table-rspace: 0pt;
+  }
+  img {
+    border: 0;
+    line-height: 100%;
+    outline: none;
+    text-decoration: none;
+  }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  /* Button Table - controls button width and alignment */
+  .button-table {
+    width: 336px; /* Ancho Desktop L basado en user dimension */
+    max-width: 336px; /* Asegura que no exceda este ancho */
+    mso-table-lspace: 0pt; /* Resets for Outlook */
+    mso-table-rspace: 0pt;
+    border-collapse: collapse;
+  }
+
+  /* Button Cell - background, border-radius, padding */
+  .button-cell {
+    background-color: #0076c7; /* Color de fondo del botón */
+    border-radius: 4px; /* Bordes redondeados (soporte variable) */
+    padding: 12px 24px; /* Padding Desktop L (igual a S/M Desktop) */
+    text-align: center; /* Centrar el texto dentro del botón */
+  }
+
+  /* Button Link (<a> tag) - text styles and display */
+  .button-link {
+    color: #ffffff; /* Color del texto */
+    font-family: Roboto, Arial, sans-serif; /* Fuente principal con fallbacks */
+    font-size: 16px; /* Tamaño de fuente (igual a S/M) */
+    font-weight: 400; /* Peso de fuente (igual a S/M) */
+    line-height: 24px; /* Altura de línea (igual a S/M) */
+    text-decoration: none; /* Eliminar subrayado del enlace */
+    display: block; /* Hace que el área del padding sea clicable */
+  }
+
+  /* Mobile Responsiveness */
+  @media only screen and (max-width: 599px) {
+    .button-table {
+      width: 100% !important; /* Ocupa todo el ancho disponible en mobile */
+      max-width: 328px !important; /* Pero no excede el ancho Mobile L (user dimension) */
+      box-sizing: border-box; /* Ayuda a que el padding no empuje el ancho total */
+    }
+    .button-cell {
+      /* Padding Mobile L (igual a S/M Mobile) */
+      padding: 8px 16px !important; /* !important para sobrescribir estilos desktop */
+    }
+    /* Los estilos de fuente son los mismos para L mobile/desktop (16px, 24px) */
+  }
+
+  /* Dark Mode (Optional) */
+  @media (prefers-color-scheme: dark) {
+    /* Add dark mode specific styles here if your brand requires them */
+  }
+</style>
+<div
+  style="
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+  "
+>
+  <table
+    border="0"
+    cellpadding="0"
+    cellspacing="0"
+    width="100%"
+    role="presentation"
+  >
+    <tr>
+      <td
+        height="32"
+        style="
+          font-size: 32px;
+          line-height: 32px;
+          mso-line-height-rule: exactly;
+        "
+      >
+        &nbsp;
+      </td>
+    </tr>
+  </table>
+
+  <table
+    border="0"
+    cellpadding="0"
+    cellspacing="0"
+    width="100%"
+    role="presentation"
+  >
+    <tr>
+      <td align="center" valign="top">
+        <table
+          border="0"
+          cellpadding="0"
+          cellspacing="0"
+          role="presentation"
+          class="button-table"
+          style="
+            width: 336px;
+            max-width: 336px;
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+            border-collapse: collapse;
+          "
+        >
+          <tr>
+            <td
+              align="center"
+              class="button-cell"
+              style="
+                background-color: #0076c7;
+                border-radius: 4px;
+                mso-border-radius: 4px;
+                padding: 12px 24px;
+              "
+            >
+              <a
+                href="[TU_ENLACE_AQUI]"
+                target="_blank"
+                class="button-link"
+                style="
+                  color: #ffffff;
+                  font-family: Roboto, Arial, sans-serif;
+                  font-size: 16px;
+                  font-weight: 400;
+                  line-height: 24px;
+                  text-decoration: none;
+                  display: block;
+                "
+              >
+                Iniciar encuesta
+              </a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</div>

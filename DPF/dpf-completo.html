@@ -1,0 +1,391 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="es" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>Tienda Personal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style type="text/css">
+        /* === RESETEO GLOBAL === */
+        body { margin: 0; padding: 0; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; background-color: #ffffff; }
+        table { border-collapse: collapse; border-spacing: 0; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; display: block; }
+        p { margin: 1em 0; }
+        
+        /* === ESTILOS GENERALES DE TEXTO === */
+        .title-text { font-family: 'Roboto', Arial, sans-serif !important; font-size: 18px !important; line-height: 26px !important; font-weight: 700 !important; color: #052C50 !important; text-align: center !important; }
+        .subtitle-text { font-family: 'Roboto', Arial, sans-serif !important; font-size: 16px !important; line-height: 24px !important; color: #333333 !important; text-align: center !important; }
+        .bold { font-weight: 700 !important; }
+        .regular { font-weight: 400 !important; }
+
+        /* === ESTILOS HERO === */
+        .hero-text { font-family: 'Roboto', Arial, sans-serif; font-size: 36px; line-height: 44px; font-weight: 400; color: #ffffff; margin: 0; text-align: center; word-wrap: break-word; }
+
+        /* === ESTILOS PAGO === */
+        .available-label { font-family: 'Roboto', Arial, sans-serif !important; font-size: 22px !important; line-height: 30px !important; font-weight: 500 !important; color: #303033 !important; text-align: center !important; }
+        .available-amount { font-family: 'Roboto', Arial, sans-serif !important; font-size: 36px !important; line-height: 44px !important; font-weight: 500 !important; color: #052C50 !important; text-align: center !important; }
+        .button-text { font-family: 'Roboto', Arial, sans-serif !important; font-size: 16px !important; line-height: 24px !important; font-weight: 400 !important; color: white !important; text-align: center !important; text-decoration: none !important; }
+
+        /* === ESTILOS DETALLES === */
+        .option-amount, .total-amount, .interest-no, .interest-yes { font-family: 'Roboto', Arial, sans-serif !important; }
+        .option-amount { font-size: 16px !important; line-height: 24px !important; font-weight: 500 !important; color: #303033 !important; }
+        .option-cuotas { font-size: 16px !important; line-height: 24px !important; font-weight: 400 !important; color: #303033 !important; }
+        .total-amount { font-size: 16px !important; line-height: 24px !important; font-weight: 500 !important; color: #303033 !important; text-align: right !important; }
+        .interest-no { font-size: 16px !important; line-height: 24px !important; font-weight: 400 !important; color: #01893D !important; text-align: right !important; }
+        .interest-yes { font-size: 16px !important; line-height: 24px !important; font-weight: 400 !important; color: #121212 !important; text-align: right !important; }
+        .disclaimer-text { font-family: 'Roboto', Arial, sans-serif !important; font-size: 16px !important; line-height: 24px !important; font-weight: 400 !important; color: #333333 !important; }
+        .feature-text { font-family: 'Roboto', Arial, sans-serif !important; font-size: 16px !important; line-height: 24px !important; font-weight: 400 !important; color: #303033 !important; }
+        .feature-icon { width: 28px !important; height: 28px !important; }
+        .feature-icon-td { width: 28px !important; }
+
+        /* === MEDIA QUERIES (MOBILE) === */
+        @media only screen and (max-width: 599px) {
+            .wrapper, .header-wrapper-mobile, .social-wrapper, .legal-wrapper-mobile { width: 100% !important; max-width: 100% !important; }
+            .wrapper-inner { width: 100% !important; max-width: 328px !important; }
+            
+            /* HERO Mobile */
+            .wrapper-hero { height: 230px !important; }
+            .mobile-padding { padding-left: 15px !important; padding-right: 15px !important; }
+            .hero-text { font-size: 28px !important; line-height: 36px !important; padding: 0 20px !important; }
+
+            /* WHATSAPP Mobile */
+            .desktop-hide { display: none !important; height: 0 !important; width: 0 !important; overflow: hidden !important; font-size: 0 !important; line-height: 0 !important; }
+            .mobile-show { display: block !important; width: 100% !important; max-width: 360px !important; margin: 0 auto !important; height: auto !important; max-height: none !important; overflow: visible !important; }
+            .mobile-height { height: 60px !important; }
+
+            /* Textos y Componentes Mobile */
+            .title-text { font-size: 16px !important; line-height: 24px !important; }
+            .subtitle-text { font-size: 14px !important; line-height: 22px !important; }
+            .header-td-mobile { height: 48px !important; background-size: cover !important; }
+            .subheader-td-mobile { height: 56px !important; }
+            .header-img-mobile { width: 100% !important; height: auto !important; }
+            .option-amount, .option-cuotas, .total-amount, .interest-no, .interest-yes, .disclaimer-text { font-size: 14px !important; line-height: 22px !important; }
+            .card-padding { padding: 12px !important; }
+            .feature-text { font-size: 14px !important; line-height: 22px !important; }
+            .feature-icon, .feature-icon-td { width: 26px !important; height: 26px !important; }
+            
+            /* REDES Mobile */
+            .social-bar { height: 70px !important; background-size: cover !important; }
+            .mobile-link { height: 70px !important; line-height: 70px !important; }
+            .brand-td { width: 33% !important; display: block !important; float: left; height: 70px !important; } /* Mantiene espacio en mobile */
+            /* .social-td { width: 15% !important; display: block !important; float: left; height: 70px !important; } */
+            
+            .legal-wrapper-mobile { max-width: 360px !important; }
+            .legal-text-mobile, .legal-link-mobile { font-size: 12px !important; line-height: 16px !important; }
+        }
+    </style>
+</head>
+<body bgcolor="#ffffff" text="#000000" style="background-color: #ffffff; color: #000000; padding: 0px; margin: 0;">
+    <div style="font-size:0; line-height:0;"><custom name="opencounter" type="tracking"><custom name="usermatch" type="tracking" /></div>
+    
+    <center>
+        <table width="100%" border="0" cellpadding="0" cellspacing="0" align="center" style="background-color: #ffffff;">
+            <tr>
+                <td align="center" valign="top">
+                    
+                    <table align="center" bgcolor="#efefef" border="0" cellpadding="0" cellspacing="0" style="max-width: 600px; width: 100%;" width="600">
+                        <tr>
+                            <td align="center" height="50" valign="middle">
+                                <a alias="Ver Online" href="%%view_email_url%%" style="color: #666666; font-size: 11px; font-family: 'Segoe UI', Verdana, sans-serif; text-decoration: none;">VER ONLINE</a>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table border="0" cellpadding="0" cellspacing="0" class="header-wrapper-mobile" style="width: 600px; max-width: 600px;" width="600">
+                        <tr>
+                            <td align="center" background="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/5d743225-cb59-4a00-ad3a-f344f3d7ece3.png" class="header-td-mobile" style="background-image: url('https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/5d743225-cb59-4a00-ad3a-f344f3d7ece3.png'); background-position: center center; background-size: cover; background-repeat: no-repeat; height: 48px;" valign="middle">
+                                <div style="height: 100%; width: 100%;"></div>
+                                </td>
+                        </tr>
+                    </table>
+
+                    <table border="0" cellpadding="0" cellspacing="0" class="header-wrapper-mobile" style="width: 600px; max-width: 600px;" width="600">
+                        <tr>
+                            <td align="center" background="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/0480f024-8232-4409-9b7c-b314ad7a6754.png" class="subheader-td-mobile" style="background-image: url('https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/0480f024-8232-4409-9b7c-b314ad7a6754.png'); background-position: center center; background-size: cover; background-repeat: no-repeat; height: 56px;" valign="middle">
+                                <div style="height: 100%; width: 100%;"></div>
+                                </td>
+                        </tr>
+                    </table>
+
+                    <table border="0" cellpadding="0" cellspacing="0" class="wrapper" width="600" style="max-width: 600px; width: 600px;">
+                        <tr>
+                            <td align="center">
+                                <table border="0" cellpadding="0" cellspacing="0" class="wrapper" style="max-width: 600px; width: 600px; height: 263px" width="600">
+                                    <tr>
+                                        <td align="center" background="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/fc1fa64e-dae7-485b-b75b-f3076b664f54.png" class="mobile-padding" style="background-image: url('https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/fc1fa64e-dae7-485b-b75b-f3076b664f54.png'); background-position: left center; background-size: cover; background-repeat: no-repeat; min-height: 263px; padding: 0;" valign="middle">
+                                            <div>
+                                                <h1 class="hero-text" style="font-family: 'Roboto', Arial, sans-serif; font-size: 36px; line-height: 44px; font-weight: 400; color: #ffffff; margin: 0; text-align: left; word-wrap: break-word; padding: 0 70px;">
+                                                    &iexcl;Estrenar celu nuevo es m&aacute;s f&aacute;cil!
+                                                </h1>
+                                            </div>
+                                            </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table border="0" cellpadding="0" cellspacing="0" class="wrapper-inner" width="488" style="max-width: 488px; width: 488px; margin-top: 20px;">
+                        <tr>
+                            <td align="center" style="padding: 0;">
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tr>
+                                        <td class="title-text" style="padding: 0 0 4px 0;">
+                                            Eleg&iacute; celus, accesorios y mucho m&aacute;s.
+                                        </td>
+                                    </tr>
+                                </table>
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tr>
+                                        <td class="subtitle-text" style="padding: 0;">
+                                            <span class="regular">Financ&iacute;alo en </span> <span class="bold">cuotas fijas</span> <span class="regular"> con tus pr&oacute;ximas facturas </span> <span class="bold">&iexcl;Sin tarjeta!</span>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table border="0" cellpadding="0" cellspacing="0" class="wrapper-inner" width="488" style="max-width: 488px; width: 488px;">
+                        <tr>
+                            <td align="center" style="padding: 20px 0;">
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #C8EEFF; border-radius: 8px;">
+                                    <tr>
+                                        <td align="center" style="padding: 16px 20px;">
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                <tr>
+                                                    <td class="available-label" style="padding: 0 0 8px 0;">Tu disponible es:</td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="available-amount">$1,000,000</td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="center">
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tr>
+                                        <td align="center" style="padding: 0 0 20px 0;">
+                                            <a href="#" class="button-text" style="display: inline-block; background-color: #0076C7; border-radius: 8px; padding: 12px 24px; text-decoration: none;">Ir a tienda</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table border="0" cellpadding="0" cellspacing="0" class="wrapper-inner" width="488" style="max-width: 488px; width: 488px;">
+                        <tr>
+                            <td align="left" style="padding: 0 0 8px 0;">
+                                <div class="title-text" style="text-align: left !important;">&iquest;C&oacute;mo veo el precio de cada cuota?</div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="left" style="padding: 0 0 20px 0;">
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tr>
+                                        <td align="left" class="feature-icon-td" style="padding: 0 4px 0 0;" valign="top">
+                                            <img alt="check-circle" class="feature-icon" src="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/b6bc0bda-42c4-4f07-ae34-41d136bbe1be.png" width="28">
+                                        </td>
+                                        <td align="left" style="padding: 0;" valign="middle">
+                                            <div class="feature-text">Entr&aacute; a conocer medios de pago y financiaci&oacute;n en cuotas</div>
+                                        </td>
+                                    </tr>
+                                </table>
+                                <div style="height: 10px;"></div>
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tr>
+                                        <td align="left" class="feature-icon-td" style="padding: 0 4px 0 0;" valign="top">
+                                            <img alt="check-circle" class="feature-icon" src="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/b6bc0bda-42c4-4f07-ae34-41d136bbe1be.png" width="28">
+                                        </td>
+                                        <td align="left" style="padding: 0;" valign="middle">
+                                            <div class="feature-text">&iexcl;Eleg&iacute; cada cuota en tu factura y listo!</div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table border="0" cellpadding="0" cellspacing="0" class="wrapper-inner" width="488" style="max-width: 488px; width: 488px;">
+                        <tr>
+                            <td align="left" style="padding: 0;">
+                                <div class="title-text" style="text-align: left !important; margin-bottom:16px;">Cuotas en tu factura</div>
+                                <table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: white; border: 1px solid #E3E1E6; border-radius: 8px; margin-bottom:16px">
+                                    <tr>
+                                        <td class="card-padding" style="padding: 16px;">
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                <tr>
+                                                    <td width="50%" align="left" style="padding: 2px 0; vertical-align: top;">
+                                                        <div class="option-amount">1x $299.999,0</div>
+                                                        <div class="option-cuotas">1 cuota</div>
+                                                    </td>
+                                                    <td width="50%" align="right" style="padding: 2px 0; vertical-align: top;">
+                                                        <div class="total-amount">$299.999,0</div>
+                                                        <div class="interest-no">Sin interés</div>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin: 4px 0;"><tr><td style="border-bottom: 1px solid #E3E1E6; height: 1px; font-size: 1px; line-height: 1px;">&nbsp;</td></tr></table>
+                                            
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                <tr>
+                                                    <td width="50%" align="left" style="padding: 2px 0; vertical-align: top;">
+                                                        <div class="option-amount">3x $40.806,69</div>
+                                                        <div class="option-cuotas">3 cuotas</div>
+                                                    </td>
+                                                    <td width="50%" align="right" style="padding: 2px 0; vertical-align: top;">
+                                                        <div class="total-amount">$122.420,08</div>
+                                                        <div class="interest-yes">22.42% de interés</div>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin: 4px 0;"><tr><td style="border-bottom: 1px solid #E3E1E6; height: 1px; font-size: 1px; line-height: 1px;">&nbsp;</td></tr></table>
+
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                <tr>
+                                                    <td width="50%" align="left" style="padding: 2px 0; vertical-align: top;">
+                                                        <div class="option-amount">6x $22.710,39</div>
+                                                        <div class="option-cuotas">6 cuotas</div>
+                                                    </td>
+                                                    <td width="50%" align="right" style="padding: 2px 0; vertical-align: top;">
+                                                        <div class="total-amount">$132.262,34</div>
+                                                        <div class="interest-yes">36.26% de interés</div>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin: 4px 0;"><tr><td style="border-bottom: 1px solid #E3E1E6; height: 1px; font-size: 1px; line-height: 1px;">&nbsp;</td></tr></table>
+
+                                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                <tr>
+                                                    <td width="50%" align="left" style="padding: 2px 0; vertical-align: top;">
+                                                        <div class="option-amount">9x $17.045,32</div>
+                                                        <div class="option-cuotas">9 cuotas</div>
+                                                    </td>
+                                                    <td width="50%" align="right" style="padding: 2px 0; vertical-align: top;">
+                                                        <div class="total-amount">$153.407,87</div>
+                                                        <div class="interest-yes">36.26% de interés</div>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="left" style="padding: 4px 0 20px 0;">
+                                <div class="disclaimer-text">El cobro de la primera cuota se realiza en la primera factura de tus servicios que se emite posterior a la compra realizada.</div>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table border="0" cellpadding="0" cellspacing="0" width="600" class="desktop-hide">
+                        <tr>
+                            <td background="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/c5e8d14b-d09d-4d5a-81bc-a862158e273c.png"
+                                valign="top" style="
+                                    background-image: url('https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/c5e8d14b-d09d-4d5a-81bc-a862158e273c.png'); 
+                                    background-size: 600px 72px; 
+                                    background-position: top center; 
+                                    background-repeat: no-repeat;
+                                    width: 600px;
+                                    height: 72px;
+                                ">
+                                <div>
+                                    <table border="0" cellpadding="0" cellspacing="0" width="100%" height="72">
+                                        <tr>
+                                            <td width="335" style="font-size:1px; line-height:1px;">&nbsp;</td>
+                                            <td width="115" align="center" style="vertical-align: middle;">
+                                                <a href="https://api.whatsapp.com/send?phone=TU_NUMERO" target="_blank"
+                                                    style="display: block; width: 100%; height: 72px; text-decoration: none; border: 0;">
+                                                    <span style="display:block; width:100%; height:100%;">&nbsp;</span>
+                                                </a>
+                                            </td>
+                                            <td width="150" style="font-size:1px; line-height:1px;">&nbsp;</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                                </td>
+                        </tr>
+                    </table>
+
+                    <div class="mobile-show" style="display: none; max-height: 0; overflow: hidden; mso-hide: all;">
+                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                            <tr>
+                                <td class="mobile-height" valign="top"
+                                    background="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/ac397a6f-13a3-4017-8371-fb1c73137910.png"
+                                    style="
+                                        background-image: url('https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/ac397a6f-13a3-4017-8371-fb1c73137910.png'); 
+                                        background-size: 360px 60px; 
+                                        background-position: center top;
+                                        background-repeat: no-repeat; 
+                                        height: 60px;
+                                    ">
+                                    <table border="0" cellpadding="0" cellspacing="0" width="100%" height="100%">
+                                        <tr>
+                                            <td width="55%" style="font-size:1px; line-height:1px;">&nbsp;</td>
+                                            <td width="45%" align="center" style="vertical-align: middle;">
+                                                <a href="https://api.whatsapp.com/send?phone=TU_NUMERO" target="_blank"
+                                                    style="display: block; width: 100%; height: 100%; text-decoration: none; border: 0;">
+                                                    <span style="display:block; width:100%; height:100%;">&nbsp;</span>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <table border="0" cellpadding="0" cellspacing="0" class="social-wrapper" style="width: 600px; max-width: 600px;" width="600">
+                        <tr class="social-bar" background="https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/c6000471-e59c-4c2e-b655-2af3d7a0c3ec.png" style="background-image: url('https://image.info.personalflow.com.ar/lib/fe2f11747364047b711073/m/1/c6000471-e59c-4c2e-b655-2af3d7a0c3ec.png'); background-size: 100% 100%; background-repeat: no-repeat; background-position: center center; height: 80px;">
+                            <!--<td class="social-td brand-td" align="center" style="width: 15%; padding: 0;"></td> --><td class="social-td" align="center" style="width: 45%; padding: 0; vertical-align: middle; cursor: pointer;">
+                                <a href="https://facebook.com/" class="mobile-link" style="display: block; width: 100%; height: 80px; text-decoration: none; color: transparent;">&nbsp;</a>
+                            </td>
+                            <td class="social-td" align="center" style="width: 10%; padding: 0; vertical-align: middle; cursor: pointer;">
+                                <a href="https://twitter.com/" class="mobile-link" style="display: block; width: 100%; height: 80px; text-decoration: none; color: transparent;">&nbsp;</a>
+                            </td>
+                            <td class="social-td" align="center" style="width: 45%; padding: 0; vertical-align: middle; cursor: pointer;">
+                                <a href="https://youtube.com/" class="mobile-link" style="display: block; width: 100%; height: 80px; text-decoration: none; color: transparent;">&nbsp;</a>
+                            </td>
+                            
+                            </tr>
+                    </table>
+
+                    <table border="0" cellpadding="0" cellspacing="0" class="legal-wrapper-mobile" style="width: 600px; max-width: 600px; background-color: #ffffff;" width="600">
+                        <tr>
+                            <td align="center" style="padding: 16px;">
+                                <div style="font-family: 'Roboto', Arial, sans-serif; text-align: left; color: #5e5e62;">
+                                    <span style="font-size: 22px; line-height: 30px; color: #5e5e62;">C.F.T.: 0%</span><br />
+                                    <span class="legal-text-mobile" style="font-size: 14px; line-height: 22px; color: #5e5e62;">
+                                        TELECOM ARGENTINA S.A., CUIT 30-63945373-8, GENERAL HORNOS 690, CABA.<br /><br />
+                                        Si no desea seguir recibiendo nuestras comunicaciones haga click en Desuscribirme debajo.<br /><br />
+                                        El titular de los datos personales tiene la facultad de ejercer el derecho de acceso a los mismos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un inter&eacute;s leg&iacute;timo al efecto conforme a lo establecido en el Art&iacute;culo 14, Inciso 3 de la Ley 25.326.<br /><br />
+                                        LEY 25.326 - ART. 27. - INC. 3. El titular podr&aacute; en cualquier momento solicitar el retiro o bloqueo de su nombre de los bancos de datos a los que se refiere el presente art&iacute;culo.<br /><br />
+                                        DECRETO 1558/01 - ART. 27. - 3er. P&Aacute;RRAFO. En toda comunicaci&oacute;n con fines de publicidad que se realice por correo, tel&eacute;fono, correo electr&oacute;nico, Internet u otro medio a distancia a conocer, se deber&aacute; indicar, en forma expresa y destacada, la posibilidad del titular del dato de solicitar el retiro o bloqueo, total o parcial, de su nombre de la base de datos. A pedido del interesado, se deber&aacute; informar el nombre del responsable o usuario del banco de datos que provey&oacute; la informaci&oacute;n.<br /><br />
+                                        La AGENCIA DE ACCESO A LA INFORMACI&Oacute;N P&Uacute;BLICA, &Oacute;rgano de control de la ley N&deg; 25.326, tiene la atribuci&oacute;n de atender las denuncia y reclamos que se interpongan con relaci&oacute;n al incumplimiento de las normas sobre protecci&oacute;n de datos personales. Para desuscribirte de nuestras comunicaciones, ingres&aacute;
+                                    </span>
+                                    <a class="legal-link-mobile" href="#" style="color: #0076c7; text-decoration: underline; font-size: 14px; line-height: 22px;">aqu&iacute;</a>
+                                    <span class="legal-text-mobile" style="font-size: 14px; line-height: 22px; color: #5e5e62;">.</span>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+
+                </td>
+            </tr>
+            <tr>
+              <td valign="top">
+                 <custom type="footer" />
+              </td>
+            </tr>
+        </table>
+    </center>
+</body>
+</html>

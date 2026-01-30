@@ -1,0 +1,127 @@
+<meta charset="UTF-8" /><meta
+  name="viewport"
+  content="width=device-width, initial-scale=1.0"
+/><meta http-equiv="X-UA-Compatible" content="IE=edge" /><title> </title
+><!--[if !mso
+]><!--><link
+  href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap"
+  rel="stylesheet"
+/>
+<!--<!
+[endif]--><style type="text/css">
+  /* RESET */
+  body {
+    margin: 0;
+  }
+
+  /* CLASES UTILITARIAS */
+  /* Importante: border-collapse separate permite bordes redondeados */
+  .rounded-card {
+    border-collapse: separate !important;
+    overflow: hidden;
+  }
+
+  /* ESTILOS MOBILE (Max 599px) */
+  @media only screen and (max-width: 599px) {
+    .wrapper-highlight {
+      width: 100% !important;
+      max-width: 100% !important;
+      padding-left: 16px !important;
+      padding-right: 16px !important;
+      box-sizing: border-box !important;
+    }
+
+    /* Caja Mobile: Máximo 328px, centrada, borde 8px */
+    .notification-box {
+      width: 100% !important;
+      max-width: 328px !important;
+      margin: 0 auto !important;
+      border-radius: 8px !important; /* Cambio de radio para mobile */
+    }
+
+    /* Texto Mobile: 14px */
+    .notification-text {
+      font-size: 14px !important;
+      line-height: 22px !important;
+    }
+  }</style><!-- Fixes para Outlook Desktop --><!--[if mso]>
+  <style type="text/css">
+    .fallback-font {
+      font-family: Arial, Helvetica, sans-serif !important;
+    }
+    table {
+      border-collapse: separate !important;
+    }
+  </style>
+<![endif]-->
+<center>
+  <table
+    border="0"
+    cellpadding="0"
+    cellspacing="0"
+    style="background-color: #ffffff"
+    width="100%"
+  >
+    <tr>
+      <td align="center" style="padding: 20px 0 0" valign="top">
+        <!-- INICIO COMPONENTE NOTIFICACIÓN --><!-- Wrapper de 504px para mantener consistencia con el componente anterior -->
+        <table
+          border="0"
+          cellpadding="0"
+          cellspacing="0"
+          class="wrapper-highlight"
+          style="width: 504px; max-width: 504px"
+          width="504"
+        >
+          <tr>
+            <td align="center">
+              <!--[if mso]>
+                <table border="0" cellspacing="0" cellpadding="0" width="504" align="center"><tr><td>
+                <!
+              [endif]--><!-- NOTA: Desktop border-radius: 16px. Mobile se sobrescribe a 8px en CSS -->
+              <table
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                class="notification-box rounded-card"
+                style="
+                  width: 100%;
+                  background-color: #e8f8ff;
+                  border-radius: 16px;
+                  border-collapse: separate;
+                "
+                width="100%"
+              >
+                <tr>
+                  <td align="left" style="padding: 16px">
+                    <!-- Texto: Desktop 16px/24px | Mobile 14px/22px -->
+                    <div
+                      class="notification-text fallback-font"
+                      style="
+                        font-family: 'Roboto', Arial, sans-serif;
+                        font-size: 16px;
+                        font-weight: 400;
+                        color: #121212;
+                        line-height: 24px;
+                        text-align: left;
+                        margin: 0;
+                      "
+                    >
+                      Tendr&aacute;s un incremento de hasta 3% respecto del mes
+                      anterior en el precio de lista de tus servicios
+                      contratados, adicionales y/u otros cargos. (*)
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              <!--[if mso]>
+                </td></tr></table>
+                <![endif]-->
+            </td>
+          </tr>
+        </table>
+        <!-- FIN COMPONENTE NOTIFICACIÓN -->
+      </td>
+    </tr>
+  </table>
+</center>

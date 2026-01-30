@@ -1,0 +1,135 @@
+<meta charset="UTF-8" /><meta
+  content="width=device-width, initial-scale=1"
+  name="viewport"
+/><meta content="IE=edge" http-equiv="X-UA-Compatible" /><!--[if !mso]>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap"
+    rel="stylesheet"
+  /> <!
+[endif]--><title> </title
+><style type="text/css">
+  html,
+  body {
+    font-family: "Roboto", "Trebuchet MS", Arial, Helvetica, sans-serif !important;
+  }
+
+  @media screen and (max-device-width: 599px), screen and (max-width: 599px) {
+    .wrapper {
+      width: 100% !important;
+      max-width: 600px !important; /* Mantenemos el wrapper general si se usa */
+    }
+
+    .card-padding {
+      /* Padding Mobile: 16px T/B, 16px L/R */
+      padding: 16px !important;
+    }
+
+    .total-card {
+      max-width: 100% !important; /* La tarjeta azul ocupa todo el ancho móvil */
+    }
+
+    .total-title {
+      font-size: 16px !important;
+      line-height: 26px !important;
+    }
+    .total-price {
+      font-size: 24px !important;
+      line-height: 32px !important;
+    }
+  }
+</style>
+<center>
+  <!-- Wrapper principal (invisible, para centrar) -->
+  <table
+    border="0"
+    cellpadding="0"
+    cellspacing="0"
+    class="wrapper"
+    style="border-collapse: collapse; max-width: 600px"
+    width="100%"
+  >
+    <tr>
+      <!-- Padding Desktop: 16px T/B, 48px L/R --><!-- Padding Mobile: 16px (definido en .card-padding) -->
+      <td
+        align="center"
+        class="card-padding"
+        style="margin: 0; border: 0; padding: 16px 48px"
+      >
+        <!--[if (gte mso 9)|(IE)]>
+        <table align="center" border="0" cellspacing="0" cellpadding="0" width="430" style="max-width:430px; border-collapse:collapse;" bgcolor="#C8EEFF">
+        <tr>
+        <td align="center" valign="top" width="430">
+        <!
+        [endif]--><!-- Esta es la tabla con el borde redondeado -->
+        <table
+          align="center"
+          bgcolor="#C8EEFF"
+          border="0"
+          cellpadding="0"
+          cellspacing="0"
+          class="total-card"
+          style="
+            border-collapse: separate;
+            max-width: 430px;
+            border-radius: 8px;
+          "
+          width="100%"
+        >
+          <!-- Espaciador superior -->
+          <tr>
+            <td height="12" style="font-size: 1px; line-height: 1px">&nbsp;</td>
+          </tr>
+          <!-- Fila 1: Total a pagar -->
+          <tr>
+            <td
+              align="center"
+              class="total-title"
+              style="
+                padding: 0 16px;
+                margin: 0;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 26px;
+                text-align: center;
+                font-family: 'Roboto', Arial, sans-serif;
+                border: none !important;
+                color: #121212;
+              "
+            >
+              Total a pagar
+            </td>
+          </tr>
+          <!-- Fila 2: Precio -->
+          <tr>
+            <td
+              align="center"
+              class="total-price"
+              style="
+                padding: 0 16px;
+                margin: 0;
+                font-size: 24px;
+                font-weight: 700;
+                line-height: 32px;
+                text-align: center;
+                font-family: 'Roboto', Arial, sans-serif;
+                border: none !important;
+                color: #015fb2;
+              "
+            >
+              <!-- Color Azul Oscuro -->$%%FacturaImporteTotal%%
+            </td>
+          </tr>
+          <!-- Espaciador inferior -->
+          <tr>
+            <td height="12" style="font-size: 1px; line-height: 1px">&nbsp;</td>
+          </tr>
+        </table>
+        <!--[if (gte mso 9)|(IE)]>
+        </td>
+        </tr>
+        </table>
+        <![endif]-->
+      </td>
+    </tr>
+  </table>
+</center>

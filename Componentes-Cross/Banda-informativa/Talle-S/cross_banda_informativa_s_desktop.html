@@ -1,0 +1,151 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="x-apple-disable-message-reformatting" />
+<meta name="supported-color-schemes" content="light dark" />
+
+<style type="text/css">
+  /* General Resets */
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  table,
+  td,
+  tr {
+    border-collapse: collapse;
+    mso-table-lspace: 0pt;
+    mso-table-rspace: 0pt;
+  }
+  img {
+    border: 0;
+    line-height: 100%;
+    outline: none;
+    text-decoration: none;
+    display: block;
+  }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  /* Container Styles */
+  .container-table {
+    width: 600px;
+    max-width: 600px;
+    background-color: #6744ca;
+  }
+
+  /* Icon Cell */
+  .icon-cell {
+    width: 24px;
+    padding-right: 8px;
+    vertical-align: middle;
+    text-align: center;
+  }
+
+  /* Text Cell */
+  .text-cell {
+    vertical-align: middle;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #ffffff;
+    text-align: center;
+  }
+
+  /* Mobile Responsiveness */
+  @media only screen and (max-width: 599px) {
+    .container-table {
+      width: 360px !important;
+      max-width: 360px !important;
+    }
+    .icon-cell {
+      width: 22px !important;
+      padding-right: 4px !important;
+    }
+    .icon-img {
+      width: 22px !important;
+      height: 22px !important;
+    }
+    .text-cell {
+      font-size: 14px !important;
+      line-height: 22px !important;
+    }
+  }
+
+  /* Dark Mode */
+  @media (prefers-color-scheme: dark) {
+    .container-table {
+      background-color: #4a2f8e !important;
+    }
+    .text-cell {
+      color: #ffffff !important;
+    }
+  }
+</style>
+
+<!-- Componente Banda Informativa (Talle S) -->
+<div
+  style="
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+  "
+>
+  <table
+    border="0"
+    cellpadding="0"
+    cellspacing="0"
+    width="100%"
+    role="presentation"
+    class="container-table"
+    style="
+      width: 600px;
+      max-width: 600px;
+      background-color: #6744ca;
+      margin: 0 auto;
+    "
+  >
+    <tr>
+      <td align="center" style="padding: 12px 0">
+        <table cellpadding="0" cellspacing="0" border="0" role="presentation">
+          <tr>
+            <td
+              class="icon-cell"
+              style="
+                width: 24px;
+                padding-right: 8px;
+                vertical-align: middle;
+                text-align: center;
+              "
+            >
+              <img
+                src="https://image.info.personalflow.com.ar/lib/fe2d11747364047b711075/m/1/5a03c86d-e6e8-42c5-815e-cf5a2ba08042.png"
+                alt="Icon"
+                width="24"
+                height="24"
+                class="icon-img"
+                style="width: 24px; height: 24px; display: block"
+              />
+            </td>
+            <td
+              class="text-cell"
+              style="
+                vertical-align: middle;
+                font-family: Roboto, Arial, sans-serif;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 24px;
+                color: #ffffff;
+                text-align: center;
+              "
+            >
+              12 meses de garantía solo en celus
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</div>

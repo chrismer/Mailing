@@ -1,0 +1,209 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="x-apple-disable-message-reformatting" />
+<meta name="supported-color-schemes" content="light dark" />
+
+<style type="text/css">
+  /* General Resets */
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  table,
+  td,
+  tr {
+    border-collapse: collapse;
+    mso-table-lspace: 0pt;
+    mso-table-rspace: 0pt;
+  }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  /* Container Styles */
+  .container-table {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    margin: 0 auto;
+  }
+
+  /* Volanta Cell */
+  .volanta-cell {
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #6744ca;
+  }
+
+  /* Title Cell */
+  .title-cell {
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 32px;
+    color: #052c50;
+  }
+
+  /* Bajada Cell */
+  .bajada-cell {
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #052c50;
+    text-align: center;
+  }
+
+  /* Mobile Responsiveness */
+  @media only screen and (max-width: 599px) {
+    .container-table {
+      width: 100% !important;
+      max-width: 360px !important;
+    }
+    .volanta-cell {
+      font-size: 14px !important;
+      line-height: 22px !important;
+    }
+    .title-cell {
+      font-size: 20px !important;
+      line-height: 28px !important;
+    }
+    .bajada-cell {
+      font-size: 18px !important;
+      line-height: 26px !important;
+    }
+    .title-padding {
+      padding-left: 16px !important;
+      padding-right: 16px !important;
+    }
+    .volanta-padding,
+    .bajada-padding {
+      padding-left: 16px !important;
+      padding-right: 16px !important;
+    }
+  }
+
+  /* Dark Mode 
+  @media (prefers-color-scheme: dark) {
+    .container-table {
+      background-color: #333333 !important;
+    }
+    .volanta-cell {
+      color: #9B7EF5 !important;
+    }
+    .title-cell,
+    .bajada-cell {
+      color: #A0B8D0 !important;
+    }
+  }*/
+</style>
+
+<!-- Componente Titular (Talle S) -->
+<div
+  style="
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+  "
+>
+  <table
+    border="0"
+    cellpadding="0"
+    cellspacing="0"
+    width="100%"
+    role="presentation"
+  >
+    <tr>
+      <td
+        height="32"
+        style="
+          font-size: 32px;
+          line-height: 32px;
+          mso-line-height-rule: exactly;
+        "
+      >
+         
+      </td>
+    </tr>
+  </table>
+  <table
+    align="center"
+    border="0"
+    cellpadding="0"
+    cellspacing="0"
+    width="100%"
+    role="presentation"
+    class="container-table"
+    style="max-width: 600px; background-color: #ffffff; margin: 0 auto"
+  >
+    <tr>
+      <td align="center">
+        <table
+          align="center"
+          cellpadding="0"
+          cellspacing="0"
+          border="0"
+          role="presentation"
+          width="100%"
+        >
+          <!-- Volanta -->
+          <tr>
+            <td class="volanta-padding" style="padding: 4px 8px">
+              <div
+                class="volanta-cell"
+                style="
+                  font-family: Roboto, Arial, sans-serif;
+                  font-size: 16px;
+                  font-weight: 600;
+                  line-height: 24px;
+                  color: #6744ca;
+                  text-align: center;
+                "
+              >
+                Ej. VOLANTA
+              </div>
+            </td>
+          </tr>
+          <!-- Título -->
+          <tr>
+            <td
+              class="title-padding title-cell"
+              style="
+                padding: 4px;
+                font-family: Roboto, Arial, sans-serif;
+                font-size: 24px;
+                font-weight: 500;
+                line-height: 32px;
+                color: #052c50;
+                text-align: center;
+              "
+            >
+              Ofertas imperdibles en el vivo - Desktop example
+            </td>
+          </tr>
+          <!-- Bajada -->
+          <tr>
+            <td class="bajada-padding" style="padding: 4px 8px">
+              <div
+                class="bajada-cell"
+                style="
+                  font-family: Roboto, Arial, sans-serif;
+                  font-size: 20px;
+                  font-weight: 400;
+                  line-height: 28px;
+                  color: #052c50;
+                  text-align: center;
+                "
+              >
+                ¡Descuentos por tiempo limitado!
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</div>

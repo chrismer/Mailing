@@ -1,0 +1,14 @@
+node_modules/
+package-lock.json
+.npm/
+dist/
+.env
+build/
+.DS_Store
+.vscode/
+.idea/
+.next/
+out/
+
+coverage/
+logs/

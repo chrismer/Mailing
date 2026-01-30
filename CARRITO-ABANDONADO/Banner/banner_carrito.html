@@ -1,0 +1,62 @@
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap"
+    rel="stylesheet"
+  />
+  <style type="text/css">
+    /* Estilos Mobile */
+    @media only screen and (max-width: 599px) {
+      /* Ajuste del contenedor */
+      .mobile-banner-width {
+        width: 328px !important;
+        max-width: 328px !important;
+      }
+
+      /* LA CLAVE: object-fit: cover
+            Esto hace que la imagen actúe como un "background-image"
+            recortando los lados en lugar de aplastar la imagen.
+          */
+      .mobile-img-adapt {
+        width: 328px !important;
+        height: 150px !important;
+        object-fit: cover !important;
+        border-radius: 8px !important;
+      }
+    }
+  </style>
+  <center>
+    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+      <tr>
+        <td align="center" style="padding: 10px 0">
+          <table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            class="mobile-banner-width"
+            style="max-width: 536px; margin: 0 auto"
+            width="100%"
+          >
+            <tr>
+              <td align="center" style="padding: 0" valign="middle">
+                <img
+                  alt="Banner"
+                  class="mobile-img-adapt"
+                  src="https://placehold.co/536x150/png"
+                  style="
+                    display: block;
+                    width: 100%;
+                    max-width: 536px;
+                    height: auto;
+                    border-radius: 16px;
+                    border: 0px;
+                    padding: 0px;
+                    text-align: center;
+                  "
+                  width="536"
+                />
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </center>
